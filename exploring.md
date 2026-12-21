@@ -18,6 +18,8 @@ Here I will add some trip reports and random things that I want to document and 
 
 ## Trip to London - July 2026
 
+## Trip to Munich - July 2026
+
 ## Trip to Schorfheide - May 2026
 
 ## Sprint Triathlon - Apr. 2026
@@ -26,6 +28,8 @@ Here I will add some trip reports and random things that I want to document and 
 - Run:         00:30:00
 - Transitions: 00:24:58
 - Total:       02:29:00
+
+## Leipzig Trip - Apr. 2026
 
 ## Luebeck Trip - Apr. 2026
 
@@ -45,9 +49,9 @@ Here I will add some trip reports and random things that I want to document and 
 
 ## Seattle/Reno Trip - Sept. 2025
 
-## Prague Trip - Aug. 2025
-
 ## Brocken Summit Trip - Aug. 2025
+
+## Prague Trip - Aug. 2025
 
 ## München Trip - Mar. 2025
 
@@ -59,9 +63,11 @@ Here I will add some trip reports and random things that I want to document and 
 
 ## Hamburg Trip - Jan. 2025
 
-## Nikolaus Lauf Half-Marathon - Nov. 2024
+## Nikolaus Lauf Half-Marathon - Dec. 2024
 
 ~1:45:00
+
+## Belgium Trip - Nov. 2024
 
 ## Istanbul Trip - Sept. 2024
 
